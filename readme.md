@@ -75,7 +75,7 @@ currency-converter/
 
 1. **Clone or Download** the project files
    ```bash
-   git clone https://github.com/yourusername/currency-converter.git
+   git clone
    ```
    Or download as ZIP and extract
 
